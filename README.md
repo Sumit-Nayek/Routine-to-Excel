@@ -53,7 +53,7 @@ The policy moves away from rote memorization in favor of experiential learning a
 
 ### 3. Bridging the Rural Urban Divide Through Accessible Tech
 NEP 2020 aims to reduce educational disparities and ensure equitable access across urban and rural regions alike.
-* **Low-Barrier & Lightweight:** Designed as a lightweight, low-overhead solution that works smoothly on basic hardware and low-bandwidth connections, helping educators in remote schools organize schedules just as effectively as tier-1 institutions.
+* **Low Barrier & Lightweight:** Designed as a lightweight, lowoverhead solution that works smoothly on basic hardware and low-bandwidth connections, helping educators in remote schools organize schedules just as effectively as tier-1 institutions.
 
 ---
 
